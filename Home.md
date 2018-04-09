@@ -1,1 +1,1 @@
-Welcome to the meetup wiki!
+Welcome to the Hi-Ether community wiki!
