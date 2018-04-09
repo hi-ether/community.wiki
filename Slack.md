@@ -20,5 +20,5 @@
 #share | ニュースや有益な情報の共有スペース
 #solidity | Solidity 言語に関して
 #truffle | Truffle フレームワークに関して
-#vyper | vyper 言語に関して
+#vyper | Vyper 言語に関して
 #web3 | Web3 ライブラリに関して
