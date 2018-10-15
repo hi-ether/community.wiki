@@ -1,2 +1,6 @@
 - Hi-Ether Meetup
   - https://techplay.jp/community/hi-ether
+- Meetup history
+  - https://techplay.jp/community/hi-ether/event
+- Movies
+  - https://www.youtube.com/channel/UCodxninAQeQudwlCsdKg_dA/
