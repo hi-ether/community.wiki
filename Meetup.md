@@ -12,6 +12,7 @@
     - https://june29.jp/2018/04/16/hi-ether-meetup-block-2/
     - https://y-nakajo.hatenablog.com/entry/2018/04/16/092538
   - #3
+    - https://medium.com/katsumataryo/hi-ether-meetup-3-tokyo-87712e8a4a38
   - #4
     - https://y-nakajo.hatenablog.com/entry/2018/05/30/213106
   - #5
