@@ -4,3 +4,19 @@
   - https://techplay.jp/community/hi-ether/event
 - Movies
   - https://www.youtube.com/channel/UCodxninAQeQudwlCsdKg_dA/
+- Event Reports
+  - #0
+    - https://qiita.com/tsukukobaan/items/78a2a47c61c4f5040c6a
+  - #1
+  - #2
+    - https://june29.jp/2018/04/16/hi-ether-meetup-block-2/
+    - https://y-nakajo.hatenablog.com/entry/2018/04/16/092538
+  - #3
+  - #4
+    - https://y-nakajo.hatenablog.com/entry/2018/05/30/213106
+  - #5
+  - #6
+    - http://niwatako.hatenablog.jp/entry/2018/07/20/102608
+  - #7
+    - https://y-nakajo.hatenablog.com/entry/2018/08/27/000512
+  - #8
